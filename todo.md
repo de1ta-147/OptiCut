@@ -1,0 +1,2 @@
+- tole par defaut -> 100x2000
+- demander dans l'ordre: nom, quantité, longueur, largeur
